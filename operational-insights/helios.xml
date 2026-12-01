@@ -5,13 +5,12 @@
 
   <!-- Analytics projects: cbas-core and asterixdb have helios branches; the rest are pinned to
        the master shas Helios was cut with. If Helios needs a fix in one of them, branch it
-       from its pin then and move it to that branch, as for cbas-core. asterixdb is pinned on
-       its helios branch, so changes landing there reach Helios only with a pin bump. -->
+       from its pin then and move it to that branch, as for cbas-core. -->
   <extend-project name="cbas-core" revision="helios" dest-branch="helios">
     <!-- MB-74372: workspace-level CLAUDE.md for Claude Code sessions at the client root -->
     <linkfile src="claude/workspace/CLAUDE.md" dest="CLAUDE.md" />
   </extend-project>
-  <extend-project name="asterixdb" revision="1334547bfbba8b11346d57b6aa30a4a7366ca36a" dest-branch="helios" />
+  <extend-project name="asterixdb" revision="helios" dest-branch="helios" />
   <extend-project name="analytics-dcp-client" revision="0b23dbafc95cb940f1ff68b332200c6ab844cc02" dest-branch="master" />
   <extend-project name="cbas" revision="helios" dest-branch="helios" />
   <extend-project name="cbas-ui" revision="749513e5fa07b565d5e9344a706ea9ca7465cdb6" dest-branch="master" />
