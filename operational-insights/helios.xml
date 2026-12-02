@@ -66,7 +66,7 @@
 
     <!-- Compatibility versions.  Advance the current version only; both minimums stay put,
          or the swap-rebalance and Capella online-upgrade paths break.  See plan 9.5. -->
-    <annotation name="COLUMNAR_COMPAT_VERSION" value="3.0.1"/>
+    <annotation name="COLUMNAR_COMPAT_VERSION" value="3.0.2"/>
     <annotation name="MIN_SUPPORTED_COLUMNAR_COMPAT_VERSION" value="2.0.0"/>
     <annotation name="MIN_SUPPORTED_COLUMNAR_PROVISIONED_COMPAT_VERSION" value="2.1.0"/>
   </project>
