@@ -1,0 +1,15 @@
+<manifest>
+  <remote name="couchbase" fetch="https://github.com/couchbase/" review="review.couchbase.org" />
+  <remote name="couchbase-priv" fetch="ssh://git@github.com/couchbase/" review="review.couchbase.org" />
+  
+  <default remote="couchbase" revision="release/1.1" />
+  
+  <project name="build" path="cbbuild" revision="0961883a4a6afcc1fb82e9e876af454f43944298">
+    <annotation name="RELEASE" value="1.1.2" />
+    <annotation name="PRODUCT" value="couchbase-lite-react-native" />
+    <annotation name="BLD_NUM" value="1" />
+    <annotation name="VERSION" value="1.1.2" />
+  </project>
+  <project name="couchbase-lite-react-native" remote="couchbase-priv" revision="c97656cb4b671ec7c5fd16683dab99792e7d4639" upstream="release/1.1" dest-branch="release/1.1" sync-s="true" />
+  <project name="product-texts" revision="ab8c95f00104a2146cf2e0db9d74b9b2e0eb29a5" upstream="master" dest-branch="master" />
+</manifest>
