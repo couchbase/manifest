@@ -8,7 +8,7 @@
   <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++ -->
   <!-- Couchbase-owned primary repository                 -->
   <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++ -->
-  <project name="openssl" remote="couchbasedeps" revision="refs/tags/openssl-3.5.9"/>
+  <project name="openssl" remote="couchbasedeps" revision="refs/tags/openssl-3.5.10"/>
 
   <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++ -->
   <!-- Build support - build scripts, etc.                -->
