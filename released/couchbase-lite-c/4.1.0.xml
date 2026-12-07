@@ -1,0 +1,18 @@
+<manifest>
+  <remote name="couchbase" fetch="https://github.com/couchbase/" review="review.couchbase.org" />
+  <remote name="couchbase-priv" fetch="ssh://git@github.com/couchbase/" review="review.couchbase.org" />
+  
+  <default remote="couchbase" revision="release/4.1" />
+  
+  <project name="build" path="cbbuild" revision="cf20ab9c0f7d81838212b1f2d719903ffb4a4d9e">
+    <annotation name="RELEASE" value="4.1.0" />
+    <annotation name="PRODUCT" value="couchbase-lite-c" />
+    <annotation name="BLD_NUM" value="11" />
+    <annotation name="VERSION" value="4.1.0" />
+  </project>
+  <project name="couchbase-lite-c" revision="176814f52a396d22e3ad73aec7cd47df3db14149" upstream="release/4.1" dest-branch="release/4.1" sync-s="true">
+    <copyfile src="jenkins/CMakeLists.txt" dest="CMakeLists.txt" />
+  </project>
+  <project name="couchbase-lite-c-ee" remote="couchbase-priv" revision="7a4e6e9faebf54668b26994133937443a7c85d92" upstream="release/4.1" dest-branch="release/4.1" groups="notdefault,enterprise" sync-s="true" />
+  <project name="product-texts" revision="3045d75408333b6fd7c2209fbfd7a2e4a85b3d96" upstream="master" dest-branch="master" />
+</manifest>
