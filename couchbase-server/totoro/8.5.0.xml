@@ -34,7 +34,7 @@
   <project name="eventing-ee" revision="e151634fbdb56d2ab112300cfa87e0370eac059d" path="goproj/src/github.com/couchbase/eventing-ee" remote="couchbase-priv" dest-branch="unstable" groups="notdefault,enterprise"/>
   <project name="kv_engine" revision="5272bfa8c1373951ea5cc252f91f703a85a83731" groups="kv,bsl"/>
   <project name="libcouchbase" revision="refs/tags/3.3.19"/>
-  <project name="magma" revision="652bc9ac5255f422353600e20b8df7cacd752168" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
+  <project name="magma" revision="6c34d9f864e7d4c3cdb76be08474579e872bbde7" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
   <project name="fusion" revision="02df54e223a4337aae17f833638ef5fb3e5fcb6a" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
   <project name="ns_server" revision="9aa712b5f10cf3bf944a87f94e4a1ae5ccaa5df6" groups="bsl"/>
   <project name="server-ui" remote="couchbase-priv" revision="d946eb70a7e353c340f5aa78af8fc83a4adf09f4" groups="notdefault,enterprise"/>
