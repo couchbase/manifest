@@ -19,12 +19,25 @@
         },
         "couchbase-server/totoro.xml": {
             "release": "totoro",
-            "release_name": "Totoro",
+            "release_name": "Totoro (8.5.1)",
             "parent": "branch-master.xml",
+            "production": true,
+            "start_build": 2000,
+            "trigger_blackduck": true,
+            "interval": 127,
+            "keep_git": true,
+            "restricted": true,
+            "approval_ticket": "MB-76167"
+        },
+        "couchbase-server/totoro/8.5.0.xml": {
+            "release": "totoro",
+            "release_name": "Totoro (8.5.0)",
+            "parent": "couchbase-server/totoro.xml",
             "production": true,
             "start_build": 1000,
             "trigger_blackduck": true,
-            "interval": 127,
+            "interval": 125,
+            "do-build": true,
             "keep_git": true,
             "restricted": true,
             "approval_ticket": "MB-68617"

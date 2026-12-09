@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<manifest>
+  <remote name="couchbase" fetch="https://github.com/couchbase/" review="review.couchbase.org"/>
+  <remote name="couchbase-priv" fetch="ssh://git@github.com/couchbase/" review="review.couchbase.org"/>
+  <remote name="couchbasedeps" fetch="https://github.com/couchbasedeps/" review="review.couchbase.org"/>
+  <remote name="couchbaselabs" fetch="https://github.com/couchbaselabs/" review="review.couchbase.org"/>
+  <remote name="blevesearch" fetch="https://github.com/blevesearch/"/>
+
+  <default remote="couchbase" revision="master"/>
+
+  <!-- Core Couchbase Server projects -->
+  <project name="backup" revision="ae878e1842b109910505a05d656b3b120af3733e" remote="couchbase-priv" path="backup" groups="backup,notdefault,enterprise"/>
+  <project name="bhive" path="goproj/src/github.com/couchbase/bhive" remote="couchbase-priv" revision="23013e67fb16ddae4934d57e20a03ff275fd8aa2" groups="notdefault,enterprise"/>
+  <project name="cbbs" revision="f47c6c989f75748a0c95524c2ebcc19b9afa3f64" remote="couchbase-priv" groups="backup,notdefault,enterprise"/>
+  <project name="cbft" revision="ed1b861d9dd25a46ee0413349b6feede1a736e5c"/>
+  <project name="cbftx" remote="couchbase-priv" groups="notdefault,enterprise" revision="85eed75731f1212ed3183c1324ba5d8639241616"/>
+  <project name="hebrew" remote="couchbase-priv" groups="notdefault,enterprise" revision="c57616b187889a5318688f49817ccaceb9c098b9"/>
+  <project name="cbgt" revision="0c7e969a5c416f2129c3343447e6312df1036455"/>
+  <project name="cbsummary" path="goproj/src/github.com/couchbase/cbsummary" groups="bsl" revision="4b185fb7d5f0e136755756b8cc3029ec64d51639"/>
+  <project name="couchbase-cli" revision="746801a18452a52743660166627272c18f5af94b" groups="kv"/>
+  <project name="couchdb" revision="6f1b893f4e23b6c8502df2c9d85aa3d5c782ab95" dest-branch="unstable"/>
+  <project name="couchstore" revision="9ab4f7dcbcabcf5dcd924b739f188b02273ecf98" groups="kv"/>
+  <project name="docloader" path="goproj/src/github.com/couchbase/docloader" revision="218129e2b4b06c6381c7aabb7b5c78dff7f07e3c"/>
+  <project name="forestdb" revision="9efe6d75d7d61e742af70fb47fe97ad1d04ba86f"/>
+  <project name="geocouch" revision="68f3b9d36630682d17ca5232770f1693b9b8fa18"/>
+  <project name="gocbcrypto" path="goproj/src/github.com/couchbase/gocbcrypto" remote="couchbase-priv" revision="9fb38d33fff00dcaaa154005309a277e09c6e469"/>
+  <project name="gocoverage" revision="9bb9cdea7e40df44f3f7ad1bc4a8e0f14f808f2a"/>
+  <project name="goxdcr" revision="3d3fa2609645f59ca420c4ad3e8d6bc27dea7e51" path="goproj/src/github.com/couchbase/goxdcr" remote="couchbase-priv" groups="bsl"/>
+  <project name="gometa" revision="d7595c649bfd905641e8d62df08ef6b66aacedf8" path="goproj/src/github.com/couchbase/gometa"/>
+  <project name="nitro" revision="fe9f748c807a28680dae737a799ed796d8ad1271" path="goproj/src/github.com/couchbase/nitro" dest-branch="unstable" groups="bsl"/>
+  <project name="indexing" revision="49240bfb23dba3b532efdebfe7baa15320ef62a6" path="goproj/src/github.com/couchbase/indexing" dest-branch="unstable" groups="bsl"/>
+  <project name="plasma" revision="48a04d9b2698ae5a1f595850c3dc7c625d53406f" path="goproj/src/github.com/couchbase/plasma" remote="couchbase-priv" dest-branch="unstable" groups="notdefault,enterprise"/>
+  <project name="eventing" revision="bd64dae1bdebc6533ad60b7427c0b3231c1fd1fa" path="goproj/src/github.com/couchbase/eventing" dest-branch="unstable" groups="notdefault,enterprise"/>
+  <project name="eventing-ee" revision="e151634fbdb56d2ab112300cfa87e0370eac059d" path="goproj/src/github.com/couchbase/eventing-ee" remote="couchbase-priv" dest-branch="unstable" groups="notdefault,enterprise"/>
+  <project name="kv_engine" revision="5272bfa8c1373951ea5cc252f91f703a85a83731" groups="kv,bsl"/>
+  <project name="libcouchbase" revision="refs/tags/3.3.19"/>
+  <project name="magma" revision="652bc9ac5255f422353600e20b8df7cacd752168" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
+  <project name="fusion" revision="02df54e223a4337aae17f833638ef5fb3e5fcb6a" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
+  <project name="ns_server" revision="9aa712b5f10cf3bf944a87f94e4a1ae5ccaa5df6" groups="bsl"/>
+  <project name="server-ui" remote="couchbase-priv" revision="d946eb70a7e353c340f5aa78af8fc83a4adf09f4" groups="notdefault,enterprise"/>
+  <project name="vbmap" revision="c15359c01056e099736e69d969ccfc94bb5a525c"/>
+  <project name="phosphor" revision="8f2133839d299c3cf8bb8d15fd8dcdd06b3bd508" groups="bsl,kv"/>
+  <project name="platform" revision="98a459cc99a7379efeb37c9b36968808fd5016b7" groups="bsl,kv"/>
+  <project name="product-texts"/>
+  <project name="query-ee" revision="3bdacc619d3d0489ad228e8e61d616e488a9569f" path="goproj/src/github.com/couchbase/query-ee" remote="couchbase-priv" groups="notdefault,enterprise"/>
+  <project name="query" revision="a661c49423fd2a5f33a82b0e62ab599e638c318e" path="goproj/src/github.com/couchbase/query" groups="bsl"/>
+  <project name="regulator" revision="3f70f9030926bed51287d181716bc6c02bdd9bf2" path="goproj/src/github.com/couchbase/regulator" remote="couchbase-priv" groups="notdefault,enterprise"/>
+  <project name="sigar" revision="5534f1b365477fa096aaf658800cc817b75d1135" groups="kv"/>
+  <project name="subjson" revision="1312322bf8a1ff219f80722a67a7f04a24c6f355" groups="bsl,kv"/>
+  <project name="testrunner" revision="totoro"/>
+  <project name="tlm" revision="976797389d005d0e7452a8dcabc92ad289c0f0bd" groups="bsl,kv">
+    <copyfile src="Build.sh" dest="Build.sh"/>
+    <copyfile src="GNUmakefile" dest="GNUmakefile"/>
+    <copyfile src="Makefile" dest="Makefile"/>
+    <copyfile src="CMakeLists.txt" dest="CMakeLists.txt"/>
+    <copyfile src="dot-clang-format" dest=".clang-format"/>
+    <copyfile src="dot-clang-tidy" dest=".clang-tidy"/>
+    <copyfile src="third-party-CMakeLists.txt" dest="third_party/CMakeLists.txt"/>
+  </project>
+  <project name="udf-api" path="goproj/src/github.com/couchbase/udf-api" revision="b2788ae3d412356a330b36d7f38ad2c66edb5879"/>
+  <project name="xdcrDiffer" path="goproj/src/github.com/couchbase/xdcrDiffer" revision="94578c42bdff023e6a8a635d49139851a5b3a900"/>
+  <!-- Analytics additions -->
+  <project name="cbas-core" revision="77d444e99c9df9f55531d759f20adbc8e6bd37e6" path="analytics" remote="couchbase-priv" groups="notdefault,enterprise,analytics"/>
+  <project name="asterixdb" revision="e6458fe071a028207cfe7c8ad566348acec4bc37" path="analytics/asterixdb" groups="notdefault,enterprise,analytics"/>
+  <project name="analytics-dcp-client" revision="9cb6f6ee463b01f9462c6fbb8829a2fea3468891" path="analytics/java-dcp-client" groups="notdefault,enterprise,analytics"/>
+  <project name="cbas" revision="3bf06fa545cf55b899d932d4c5a16b64be12d3d7" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" groups="notdefault,enterprise,analytics"/>
+
+  <!-- Third-party projects -->
+
+  <!-- Go support libraries - Couchbase-supported -->
+  <!-- Some are in goproj to facilitate eventual move to Go modules -->
+  <project name="n1fty" revision="a73afbc416a5876fe764286c0a41a620e3551fd1" path="goproj/src/github.com/couchbase/n1fty" groups="bsl"/>
+  <project name="go_json" revision="1523049cd1b97e628c0860c350288c309d0d44ec" path="goproj/src/github.com/couchbase/go_json"/>
+  <project name="gomemcached" revision="247555647fd41cd68b7c4f835f0a50f3233f2b24" path="goproj/src/github.com/couchbase/gomemcached" groups="backup"/>
+  <project name="cbauth" revision="98383fd588cb515b2ea38398d790e92116757ebb" path="goproj/src/github.com/couchbase/cbauth" groups="backup"/>
+  <project name="go-couchbase" revision="959eaf944140a6c660990f38b1db310ddd6d8e42" path="goproj/src/github.com/couchbase/go-couchbase" groups="backup"/>
+  <project name="goutils" revision="e96fa260fef42508a5ef063dd149b9d8982c4486" path="goproj/src/github.com/couchbase/goutils" groups="bsl"/>
+  <project name="godbc" revision="bd4312715e4f7b1b5dbc1b2138bdf9ac20f5791f" path="goproj/src/github.com/couchbase/godbc"/>
+  <project name="logstats" revision="a4bb866fc73dd68a24ad525bc09ff3d1f0c4e712" path="goproj/src/github.com/couchbase/logstats"/>
+
+  <!-- C/C++ support libraries -->
+  <project name="gsl-lite" remote="couchbasedeps" revision="refs/tags/v0.38.1" path="third_party/gsl-lite" groups="kv"/>
+  <project name="HdrHistogram_c" remote="couchbasedeps" revision="9ead6b88adbf8d6131e5ae7a3a699c477a3b4195" path="third_party/HdrHistogram_c" groups="kv"/>
+
+  <!-- Couchbase internal build infrastructure -->
+  <project name="build" path="cbbuild" groups="notdefault,build" revision="09ad83a7eda35936d4f5761e39445721428dc49d">
+    <annotation name="VERSION" value="8.5.0" keep="true"/>
+  </project>
+  <project name="voltron" remote="couchbase-priv" groups="notdefault,packaging" revision="6cc9bb84013f36d9bddef6ef732a9e562722aeaf"/>
+  <project name="couchdbx-app" groups="notdefault,packaging" revision="f797baeb32ff473cec77dae36e239dd806afc519"/>
+  <project name="product-metadata" groups="notdefault,packaging" revision="4c2c8ee8fd00341f7f3fae0d4f14410daec82a78"/>
+  <project name="golang" revision="main" remote="couchbaselabs" groups="kv"/>
+</manifest>
