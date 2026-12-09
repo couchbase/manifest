@@ -67,6 +67,11 @@
          package name, so there is no rule to derive from.  ns_server installs
          it and voltron's systemd unit starts it, so both read this. -->
     <annotation name="PRODUCT_LAUNCHER_NAME" value="operational-insights"     keep="true"/>
+    <!-- The install root a node may have been moved here from.  The offline Enterprise
+         Analytics procedure leaves var/ as a symlink into this root, and voltron spares
+         that link when an upgrade sweeps the install root.  Declared rather than derived
+         from the predecessor's package name: where a package installed is a separate fact. -->
+    <annotation name="PRODUCT_RELOCATED_FROM" value="/opt/enterprise-analytics"     keep="true"/>
 
     <!-- Compatibility versions.  Advance the current version only; both minimums stay put,
          or the swap-rebalance and Capella online-upgrade paths break.  See plan 9.5. -->
