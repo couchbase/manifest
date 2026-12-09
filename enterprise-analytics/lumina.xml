@@ -24,7 +24,8 @@
        carrying the MB-74640 fix reaches the base manifest. -->
   <extend-project name="golang" revision="supported-newer-1.26"/>
 
-  <!-- MB-71811: pick up ns_server fork w/ fix -->
+  <!-- MB-71811: pick up ns_server fork w/ fix
+       MB-75301: the fork's lumina branch also carries the MB-75741 fix -->
   <extend-project name="ns_server" revision="lumina"/>
 
   <!-- Update build project to provide different annotations -->
