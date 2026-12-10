@@ -28,7 +28,7 @@
   <project name="goxdcr" revision="3d3fa2609645f59ca420c4ad3e8d6bc27dea7e51" path="goproj/src/github.com/couchbase/goxdcr" remote="couchbase-priv" groups="bsl"/>
   <project name="gometa" revision="d7595c649bfd905641e8d62df08ef6b66aacedf8" path="goproj/src/github.com/couchbase/gometa"/>
   <project name="nitro" revision="fe9f748c807a28680dae737a799ed796d8ad1271" path="goproj/src/github.com/couchbase/nitro" dest-branch="unstable" groups="bsl"/>
-  <project name="indexing" revision="49240bfb23dba3b532efdebfe7baa15320ef62a6" path="goproj/src/github.com/couchbase/indexing" dest-branch="unstable" groups="bsl"/>
+  <project name="indexing" revision="e47b7950d6cc399c9572d77a71ea55df8a58f101" path="goproj/src/github.com/couchbase/indexing" dest-branch="unstable" groups="bsl"/>
   <project name="plasma" revision="48a04d9b2698ae5a1f595850c3dc7c625d53406f" path="goproj/src/github.com/couchbase/plasma" remote="couchbase-priv" dest-branch="unstable" groups="notdefault,enterprise"/>
   <project name="eventing" revision="bd64dae1bdebc6533ad60b7427c0b3231c1fd1fa" path="goproj/src/github.com/couchbase/eventing" dest-branch="unstable" groups="notdefault,enterprise"/>
   <project name="eventing-ee" revision="e151634fbdb56d2ab112300cfa87e0370eac059d" path="goproj/src/github.com/couchbase/eventing-ee" remote="couchbase-priv" dest-branch="unstable" groups="notdefault,enterprise"/>
