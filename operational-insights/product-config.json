@@ -24,7 +24,7 @@
             "jenkins_job": "couchbase-columnar-build",
             "restricted": true,
             "do-build": true,
-            "approval_ticket": "MB-75341"
+            "approval_ticket": "MB-76196"
         },
         "operational-insights/helios/3.0.1.xml": {
             "release": "helios",
