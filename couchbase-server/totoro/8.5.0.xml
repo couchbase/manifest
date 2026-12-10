@@ -60,8 +60,8 @@
   <project name="udf-api" path="goproj/src/github.com/couchbase/udf-api" revision="b2788ae3d412356a330b36d7f38ad2c66edb5879"/>
   <project name="xdcrDiffer" path="goproj/src/github.com/couchbase/xdcrDiffer" revision="94578c42bdff023e6a8a635d49139851a5b3a900"/>
   <!-- Analytics additions -->
-  <project name="cbas-core" revision="77d444e99c9df9f55531d759f20adbc8e6bd37e6" path="analytics" remote="couchbase-priv" groups="notdefault,enterprise,analytics"/>
-  <project name="asterixdb" revision="e6458fe071a028207cfe7c8ad566348acec4bc37" path="analytics/asterixdb" groups="notdefault,enterprise,analytics"/>
+  <project name="cbas-core" revision="8.5.0" path="analytics" remote="couchbase-priv" groups="notdefault,enterprise,analytics"/>
+  <project name="asterixdb" revision="8.5.0" path="analytics/asterixdb" groups="notdefault,enterprise,analytics"/>
   <project name="analytics-dcp-client" revision="9cb6f6ee463b01f9462c6fbb8829a2fea3468891" path="analytics/java-dcp-client" groups="notdefault,enterprise,analytics"/>
   <project name="cbas" revision="3bf06fa545cf55b899d932d4c5a16b64be12d3d7" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" groups="notdefault,enterprise,analytics"/>
 
