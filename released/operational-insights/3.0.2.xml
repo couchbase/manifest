@@ -1,0 +1,64 @@
+<manifest>
+  <remote name="blevesearch" fetch="https://github.com/blevesearch/" />
+  <remote name="couchbase" fetch="https://github.com/couchbase/" review="review.couchbase.org" />
+  <remote name="couchbase-priv" fetch="ssh://git@github.com/couchbase/" review="review.couchbase.org" />
+  <remote name="couchbasedeps" fetch="https://github.com/couchbasedeps/" review="review.couchbase.org" />
+  <remote name="couchbaselabs" fetch="https://github.com/couchbaselabs/" review="review.couchbase.org" />
+  
+  <default remote="couchbase" revision="master" />
+  
+  <project name="HdrHistogram_c" path="third_party/HdrHistogram_c" remote="couchbasedeps" revision="9ead6b88adbf8d6131e5ae7a3a699c477a3b4195" groups="kv" />
+  <project name="analytics-dcp-client" path="analytics/java-dcp-client" revision="0b23dbafc95cb940f1ff68b332200c6ab844cc02" dest-branch="master" groups="notdefault,enterprise,analytics" />
+  <project name="asterixdb" path="analytics/asterixdb" revision="f06bf7327124f3891ef681ed96cb612c2e379445" upstream="8.0.4" dest-branch="helios" groups="notdefault,enterprise,analytics" />
+  <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" upstream="master" dest-branch="master" groups="notdefault,build">
+    <annotation name="RELEASE" value="helios" />
+    <annotation name="PRODUCT" value="operational-insights" />
+    <annotation name="BLD_NUM" value="1343" />
+    <annotation name="VERSION" value="3.0.2" />
+    <annotation name="SERVER_VERSION" value="8.0.4" />
+    <annotation name="SERVER_BLD_NUM" value="8.0.4-6414" />
+    <annotation name="SERVER_RELEASE" value="morpheus" />
+    <annotation name="COLUMNAR" value="true" />
+    <annotation name="PRODUCT" value="operational-insights" />
+    <annotation name="PRODUCT_DISPLAY_NAME" value="Operational Insights" />
+    <annotation name="PRODUCT_PACKAGE_NAME" value="operational-insights" />
+    <annotation name="PRODUCT_VERSION_SUFFIX" value="operational_insights" />
+    <annotation name="PRODUCT_LAUNCHER_NAME" value="operational-insights" />
+    <annotation name="PRODUCT_RELOCATED_FROM" value="/opt/enterprise-analytics" />
+    <annotation name="COLUMNAR_COMPAT_VERSION" value="3.0.2" />
+    <annotation name="MIN_SUPPORTED_COLUMNAR_COMPAT_VERSION" value="2.0.0" />
+    <annotation name="MIN_SUPPORTED_COLUMNAR_PROVISIONED_COMPAT_VERSION" value="2.1.0" />
+  </project>
+  <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="80bd6449e00929719c90af8bcb8a2be9307c084f" upstream="8.0.4" dest-branch="helios" groups="notdefault,enterprise,analytics" />
+  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="0cb9ada8f504ba6b305c8bd47395969f8a7d7d5f" upstream="8.0.4" dest-branch="helios" groups="notdefault,enterprise,analytics" />
+  <project name="cbas-ui" revision="749513e5fa07b565d5e9344a706ea9ca7465cdb6" dest-branch="master" groups="notdefault,enterprise,analytics" />
+  <project name="cbauth" path="goproj/src/github.com/couchbase/cbauth" revision="81a5b0d15e750963b7101a862e02b5f229d4826e" groups="backup" />
+  <project name="cbsummary" path="goproj/src/github.com/couchbase/cbsummary" revision="4b185fb7d5f0e136755756b8cc3029ec64d51639" groups="bsl" />
+  <project name="columnar-ui-v1" revision="dcc1d512c9243a4c34add10aa8310d9f4bcc7613" dest-branch="master" groups="notdefault,build,enterprise,analytics" />
+  <project name="couchbase-cli" revision="385c95442597acb473a86d4f0ec1067d3667e974" groups="kv" />
+  <project name="couchdb" revision="24596eb834d165e297974411133be4da2f6512a0" upstream="8.0.4" dest-branch="unstable" />
+  <project name="couchdbx-app" revision="f797baeb32ff473cec77dae36e239dd806afc519" groups="notdefault,packaging" />
+  <project name="couchstore" revision="b11d344556d6e5827e0b84489fb70aa67ba89090" groups="kv" />
+  <project name="golang" remote="couchbaselabs" revision="75692dffa75b7e97468be344f161c290482bd399" groups="kv" />
+  <project name="goutils" path="goproj/src/github.com/couchbase/goutils" revision="50a63867412d55ae376416a1baf94126fdfb0609" groups="bsl" />
+  <project name="gsl-lite" path="third_party/gsl-lite" remote="couchbasedeps" revision="e1c381746c2625a76227255f999ae9f14a062208" upstream="refs/tags/v0.38.1" dest-branch="refs/tags/v0.38.1" groups="kv" />
+  <project name="kv_engine" revision="662274632e7c96e5347f8fb197b952ec8a6bcc17" upstream="8.0.4" dest-branch="8.0.4" groups="kv,bsl" />
+  <project name="ns_server" revision="50bed7c817b52a92dfe8fb39d5a7868b8ef2ea11" upstream="8.0.4" dest-branch="8.0.4" groups="bsl" />
+  <project name="phosphor" revision="df9f5319f138bbf973f98b8180c80f3c5f95a9d1" groups="bsl,kv" />
+  <project name="platform" revision="d62aa33a0288e7dd75f7ec0d417eda8e48d8923d" groups="bsl,kv" />
+  <project name="product-metadata" revision="60a60fd62b18986e0088139b12aa5fa5ca9e2828" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="product-texts" revision="ab8c95f00104a2146cf2e0db9d74b9b2e0eb29a5" upstream="master" dest-branch="master" />
+  <project name="query-ui" revision="1f1c86dc0c9225e196bf8ce4a7598efd11ffbb1c" groups="bsl" />
+  <project name="sigar" revision="b1718d5c99a2bd37d97fe2c96eb0fd33a06461af" groups="kv" />
+  <project name="subjson" revision="9ad6776cafbffed50a08590b675a106102d61471" groups="bsl,kv" />
+  <project name="tlm" revision="76c96a26da454ff8b7267012b8ffdec1568d321e" upstream="8.0.4" dest-branch="8.0.4" groups="bsl,kv">
+    <copyfile src="Build.sh" dest="Build.sh" />
+    <copyfile src="GNUmakefile" dest="GNUmakefile" />
+    <copyfile src="Makefile" dest="Makefile" />
+    <copyfile src="CMakeLists.txt" dest="CMakeLists.txt" />
+    <copyfile src="dot-clang-format" dest=".clang-format" />
+    <copyfile src="dot-clang-tidy" dest=".clang-tidy" />
+    <copyfile src="third-party-CMakeLists.txt" dest="third_party/CMakeLists.txt" />
+  </project>
+  <project name="voltron" remote="couchbase-priv" revision="b872aea8fd5743c833f73ffa9b1f910a246f194c" dest-branch="master" groups="notdefault,packaging" />
+</manifest>
