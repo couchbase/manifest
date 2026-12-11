@@ -36,8 +36,8 @@
   <project name="libcouchbase" revision="refs/tags/3.3.19"/>
   <project name="magma" revision="6c34d9f864e7d4c3cdb76be08474579e872bbde7" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
   <project name="fusion" revision="02df54e223a4337aae17f833638ef5fb3e5fcb6a" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
-  <project name="ns_server" revision="7c3c727d4245f910ae357b0d9463c35b2da0e95b" groups="bsl"/>
-  <project name="server-ui" remote="couchbase-priv" revision="d946eb70a7e353c340f5aa78af8fc83a4adf09f4" groups="notdefault,enterprise"/>
+  <project name="ns_server" revision="09a8b6247a9acf348d9434fe37a6bec620404f51" groups="bsl"/>
+  <project name="server-ui" remote="couchbase-priv" revision="b28b0e3e6c3c1f837f38971ff313b8579fa9953c" groups="notdefault,enterprise"/>
   <project name="vbmap" revision="c15359c01056e099736e69d969ccfc94bb5a525c"/>
   <project name="phosphor" revision="8f2133839d299c3cf8bb8d15fd8dcdd06b3bd508" groups="bsl,kv"/>
   <project name="platform" revision="98a459cc99a7379efeb37c9b36968808fd5016b7" groups="bsl,kv"/>
