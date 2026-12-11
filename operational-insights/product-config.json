@@ -15,7 +15,7 @@
         },
         "operational-insights/helios.xml": {
             "release": "helios",
-            "release_name": "Helios (3.0.2)",
+            "release_name": "Helios (3.0.2-MP1)",
             "production": true,
             "start_build": 1300,
             "trigger_blackduck": true,
@@ -24,7 +24,7 @@
             "jenkins_job": "couchbase-columnar-build",
             "restricted": true,
             "do-build": true,
-            "approval_ticket": "MB-76196"
+            "approval_ticket": "MB-76248"
         },
         "operational-insights/helios/3.0.1.xml": {
             "release": "helios",
