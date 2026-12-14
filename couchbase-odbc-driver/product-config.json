@@ -10,6 +10,12 @@
             "interval": 720,
             "keep_git": true,
             "approval_ticket": "ODBCC-84"
+        },
+        "couchbase-odbc-driver/libcouchbase-odbc.xml": {
+            "release_name": "ODBC Driver 2.1",
+            "do-build": false,
+            "restricted": true,
+            "approval_ticket": "ODBCC-84"
         }
     }
 }

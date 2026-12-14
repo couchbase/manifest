@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!--
+    This manifest is never built (do-build is false in product-config.json).
+    The ODBC driver consumes libcouchbase-odbc as a git submodule, pinned in
+    couchbase-odbc-driver, so main.xml does not list it. This manifest exists
+    only so that the Restriction Checker gates libcouchbase-odbc commits on the
+    same approval ticket as the driver.
+  -->
+  <remote name="couchbase" fetch="https://github.com/couchbase/" review="review.couchbase.org"/>
+
+  <default remote="couchbase" revision="master"/>
+
+  <!-- revision is explicit: the Restriction Checker reads the project's branch
+       from its revision attribute, not from <default revision=...> -->
+  <project name="libcouchbase-odbc" revision="master"/>
+
+  <!-- Carries the VERSION the Restriction Checker names in its report -->
+  <project name="build" path="cbbuild" revision="8ba9841f5fd3b60f22203be47bc6e81f7b9b6b2e">
+    <annotation name="VERSION" value="2.1" keep="true"/>
+  </project>
+</manifest>
