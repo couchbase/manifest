@@ -1,13 +1,15 @@
 {
     "manifests": {
         "couchbase-odbc-driver/main.xml": {
+            "release_name": "ODBC Driver 2.1",
             "production": true,
-            "restricted": false,
+            "restricted": true,
             "start_build": 100,
             "trigger_blackduck": true,
             "do-build": true,
             "interval": 720,
-            "keep_git": true
+            "keep_git": true,
+            "approval_ticket": "ODBCC-84"
         }
     }
 }
