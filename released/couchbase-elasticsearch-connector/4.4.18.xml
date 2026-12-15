@@ -1,0 +1,13 @@
+<manifest>
+  <remote name="couchbase" fetch="https://github.com/couchbase/" review="review.couchbase.org" />
+  
+  <default remote="couchbase" revision="master" />
+  
+  <project name="build" path="cbbuild" revision="f2a16b53bb74146f20d18ba2c0443d5f10a9a550">
+    <annotation name="RELEASE" value="4.4.18" />
+    <annotation name="PRODUCT" value="couchbase-elasticsearch-connector" />
+    <annotation name="BLD_NUM" value="104" />
+    <annotation name="VERSION" value="4.4.18" />
+  </project>
+  <project name="couchbase-elasticsearch-connector" revision="a555409ed92c666ffe66a6fb05c321962306e338" upstream="master" dest-branch="master" />
+</manifest>
