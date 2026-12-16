@@ -56,7 +56,7 @@
             "production": true,
             "start_build": 7000,
             "trigger_blackduck": true,
-            "interval": 125,
+            "interval": 247,
             "keep_git": true,
             "restricted": true,
             "approval_ticket": "MB-73128"
@@ -81,7 +81,7 @@
             "production": true,
             "start_build": 6400,
             "trigger_blackduck": true,
-            "interval": 125,
+            "interval": 720,
             "do-build": true,
             "keep_git": true,
             "restricted": true,
@@ -94,7 +94,7 @@
             "production": true,
             "start_build": 5800,
             "trigger_blackduck": true,
-            "interval": 283,
+            "interval": 720,
             "keep_git": true,
             "restricted": true,
             "approval_ticket": "MB-69965"
@@ -106,7 +106,7 @@
             "production": true,
             "start_build": 5500,
             "trigger_blackduck": true,
-            "interval": 283,
+            "interval": 720,
             "keep_git": true,
             "restricted": true,
             "approval_ticket": "MB-72152"
@@ -156,7 +156,7 @@
             "production": true,
             "start_build": 10100,
             "trigger_blackduck": true,
-            "interval": 123,
+            "interval": 247,
             "keep_git": true,
             "restricted": true,
             "approval_ticket": "MB-73868"
@@ -180,7 +180,7 @@
             "production": true,
             "start_build": 9200,
             "trigger_blackduck": true,
-            "interval": 123,
+            "interval": 720,
             "keep_git": true,
             "restricted": true,
             "approval_ticket": "MB-72592"
@@ -192,7 +192,7 @@
             "production": true,
             "start_build": 8800,
             "trigger_blackduck": true,
-            "interval": 123,
+            "interval": 720,
             "keep_git": true,
             "restricted": true,
             "approval_ticket": "MB-74165"
@@ -204,7 +204,7 @@
             "production": true,
             "start_build": 8400,
             "trigger_blackduck": true,
-            "interval": 123,
+            "interval": 720,
             "keep_git": true,
             "restricted": true,
             "approval_ticket": "MB-72115"
