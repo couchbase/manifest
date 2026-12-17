@@ -69,7 +69,7 @@
 
   <!-- Go support libraries - Couchbase-supported -->
   <!-- Some are in goproj to facilitate eventual move to Go modules -->
-  <project name="n1fty" revision="a73afbc416a5876fe764286c0a41a620e3551fd1" path="goproj/src/github.com/couchbase/n1fty" groups="bsl"/>
+  <project name="n1fty" revision="1a10d0b4d8ca888d0d1622f5afe2958147a77476" path="goproj/src/github.com/couchbase/n1fty" groups="bsl"/>
   <project name="go_json" revision="1523049cd1b97e628c0860c350288c309d0d44ec" path="goproj/src/github.com/couchbase/go_json"/>
   <project name="gomemcached" revision="247555647fd41cd68b7c4f835f0a50f3233f2b24" path="goproj/src/github.com/couchbase/gomemcached" groups="backup"/>
   <project name="cbauth" revision="98383fd588cb515b2ea38398d790e92116757ebb" path="goproj/src/github.com/couchbase/cbauth" groups="backup"/>
