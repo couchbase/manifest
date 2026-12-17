@@ -10,7 +10,7 @@
 
   <!-- Core Couchbase Server projects -->
   <project name="backup" revision="053a3d646faf8170abfb7bee5c5f3680c6698d2a" remote="couchbase-priv" path="backup" groups="backup,notdefault,enterprise"/>
-  <project name="bhive" path="goproj/src/github.com/couchbase/bhive" remote="couchbase-priv" revision="23013e67fb16ddae4934d57e20a03ff275fd8aa2" groups="notdefault,enterprise"/>
+  <project name="bhive" path="goproj/src/github.com/couchbase/bhive" remote="couchbase-priv" revision="d39f60cae5f747ec68c0b86e325d2ec019ae3a14" groups="notdefault,enterprise"/>
   <project name="cbbs" revision="f47c6c989f75748a0c95524c2ebcc19b9afa3f64" remote="couchbase-priv" groups="backup,notdefault,enterprise"/>
   <project name="cbft" revision="31a90b20bfea4ef3e2a81097ecdabb59b26a05c5"/>
   <project name="cbftx" remote="couchbase-priv" groups="notdefault,enterprise" revision="85eed75731f1212ed3183c1324ba5d8639241616"/>
