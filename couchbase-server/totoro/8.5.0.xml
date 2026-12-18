@@ -37,7 +37,7 @@
   <project name="magma" revision="6c34d9f864e7d4c3cdb76be08474579e872bbde7" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
   <project name="fusion" revision="02df54e223a4337aae17f833638ef5fb3e5fcb6a" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
   <project name="ns_server" revision="8.5.0" groups="bsl"/>
-  <project name="server-ui" remote="couchbase-priv" revision="b28b0e3e6c3c1f837f38971ff313b8579fa9953c" groups="notdefault,enterprise"/>
+  <project name="server-ui" remote="couchbase-priv" revision="c184c46b2324fd2e1e6599aa6350e704985474e2" groups="notdefault,enterprise"/>
   <project name="vbmap" revision="c15359c01056e099736e69d969ccfc94bb5a525c"/>
   <project name="phosphor" revision="8f2133839d299c3cf8bb8d15fd8dcdd06b3bd508" groups="bsl,kv"/>
   <project name="platform" revision="98a459cc99a7379efeb37c9b36968808fd5016b7" groups="bsl,kv"/>
