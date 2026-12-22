@@ -1,0 +1,13 @@
+<manifest>
+  <remote name="couchbase" fetch="https://github.com/couchbase/" review="review.couchbase.org" />
+  
+  <default remote="couchbase" revision="main" />
+  
+  <project name="build" path="cbbuild" revision="8ba9841f5fd3b60f22203be47bc6e81f7b9b6b2e">
+    <annotation name="RELEASE" value="1.3" />
+    <annotation name="PRODUCT" value="couchbase-odbc-driver" />
+    <annotation name="BLD_NUM" value="102" />
+    <annotation name="VERSION" value="1.3" />
+  </project>
+  <project name="couchbase-odbc-driver" revision="fa6f37862e63ea707216602b5ef849c8c403e78f" upstream="main" dest-branch="main" sync-s="true" />
+</manifest>
