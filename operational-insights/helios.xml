@@ -29,17 +29,17 @@
 
   <!-- MB-73989: the base manifest pins tlm to the sha its server build was cut from, so
        tlm work landing on morpheus never reaches this product.  Pin the head that carries
-       it; bump as further tlm work lands, as lumina.xml does for its own pin.  The 8.0.4
-       base's tlm is on the 8.0.4 branch, which lacks that work; this morpheus head carries
-       it along with the same OpenSSL 3.5.9 and Erlang 28.5.0.8 (MB-74791, MB-74788). -->
-  <extend-project name="tlm" revision="76c96a26da454ff8b7267012b8ffdec1568d321e"/>
+       it; bump as further tlm work lands.  The 8.0.5 base's tlm is on the 8.0.5 branch,
+       which lacks that work; this morpheus head carries it along with the same OpenSSL
+       3.5.10, Erlang 28.5.0.9 and cbpy 3.14.10 (MB-75635, MB-75854, MB-75636). -->
+  <extend-project name="tlm" revision="9cbb1306e4abbe6e231b5a27974d01da31a6c141"/>
 
   <!-- Update build project to provide different annotations -->
   <remove-project name="build"/>
   <project name="build" path="cbbuild" revision="" upstream="master" dest-branch="master" groups="notdefault,build">
     <annotation name="VERSION" value="3.0.3"     keep="true"/>
-    <annotation name="SERVER_VERSION" value="8.0.4"     keep="true"/>
-    <annotation name="SERVER_BLD_NUM" value="8.0.4-6414"     keep="true"/>
+    <annotation name="SERVER_VERSION" value="8.0.5"     keep="true"/>
+    <annotation name="SERVER_BLD_NUM" value="8.0.5-6809"     keep="true"/>
     <annotation name="SERVER_RELEASE" value="morpheus"     keep="true"/>
     <annotation name="COLUMNAR" value="true"     keep="true"/>
 
