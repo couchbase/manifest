@@ -42,8 +42,8 @@
   <project name="phosphor" revision="8f2133839d299c3cf8bb8d15fd8dcdd06b3bd508" groups="bsl,kv"/>
   <project name="platform" revision="98a459cc99a7379efeb37c9b36968808fd5016b7" groups="bsl,kv"/>
   <project name="product-texts"/>
-  <project name="query-ee" revision="3bdacc619d3d0489ad228e8e61d616e488a9569f" path="goproj/src/github.com/couchbase/query-ee" remote="couchbase-priv" groups="notdefault,enterprise"/>
-  <project name="query" revision="a661c49423fd2a5f33a82b0e62ab599e638c318e" path="goproj/src/github.com/couchbase/query" groups="bsl"/>
+  <project name="query-ee" revision="8.5.0" path="goproj/src/github.com/couchbase/query-ee" remote="couchbase-priv" groups="notdefault,enterprise"/>
+  <project name="query" revision="8.5.0" path="goproj/src/github.com/couchbase/query" groups="bsl"/>
   <project name="regulator" revision="3f70f9030926bed51287d181716bc6c02bdd9bf2" path="goproj/src/github.com/couchbase/regulator" remote="couchbase-priv" groups="notdefault,enterprise"/>
   <project name="sigar" revision="5534f1b365477fa096aaf658800cc817b75d1135" groups="kv"/>
   <project name="subjson" revision="1312322bf8a1ff219f80722a67a7f04a24c6f355" groups="bsl,kv"/>
