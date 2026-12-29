@@ -35,7 +35,7 @@
   <project name="kv_engine" revision="4abb183eb70544c09a63f194c4f4a0abc9c548d4" groups="kv,bsl"/>
   <project name="libcouchbase" revision="refs/tags/3.3.19"/>
   <project name="magma" revision="6c34d9f864e7d4c3cdb76be08474579e872bbde7" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
-  <project name="fusion" revision="02df54e223a4337aae17f833638ef5fb3e5fcb6a" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
+  <project name="fusion" revision="68ce18c5f813720cef50b5c7e158c10f1ab1b225" groups="notdefault,enterprise,kv_ee" remote="couchbase-priv"/>
   <project name="ns_server" revision="8.5.0" groups="bsl"/>
   <project name="server-ui" remote="couchbase-priv" revision="c184c46b2324fd2e1e6599aa6350e704985474e2" groups="notdefault,enterprise"/>
   <project name="vbmap" revision="c15359c01056e099736e69d969ccfc94bb5a525c"/>
