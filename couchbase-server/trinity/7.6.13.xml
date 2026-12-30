@@ -120,5 +120,5 @@
   <project name="voltron" revision="a2e9c45f9e43776a5a17a25e6eebdc5bb54f3bae" remote="couchbase-priv" groups="notdefault,packaging"/>
   <project name="couchdbx-app" groups="notdefault,packaging" revision="c5fb480056225d137277b46463c7e54fa180f34f"/>
   <project name="product-metadata" groups="notdefault,packaging" revision="1a8a23b57a793efb8393f6b3eadbd381cdf4357f"/>
-  <project name="golang" revision="supported-newer-1.26" remote="couchbaselabs" groups="kv"/>
+  <project name="golang" revision="75692dffa75b7e97468be344f161c290482bd399" remote="couchbaselabs" groups="kv"/>
 </manifest>
