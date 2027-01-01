@@ -34,6 +34,10 @@
        3.5.10, Erlang 28.5.0.9 and cbpy 3.14.10 (MB-75635, MB-75854, MB-75636). -->
   <extend-project name="tlm" revision="9cbb1306e4abbe6e231b5a27974d01da31a6c141"/>
 
+  <!-- CBD-7045: Go 1.26.12.  The 8.0.5 base pins golang at 1.26.11; track supported-newer-1.26,
+       as lumina does, until the base provides 1.26.12 or later. -->
+  <extend-project name="golang" revision="supported-newer-1.26"/>
+
   <!-- Update build project to provide different annotations -->
   <remove-project name="build"/>
   <project name="build" path="cbbuild" revision="" upstream="master" dest-branch="master" groups="notdefault,build">
